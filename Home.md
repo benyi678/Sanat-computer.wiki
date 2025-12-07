@@ -1,3 +1,3 @@
 Welcome to the Sanat-computer wiki!
 
-Student name : Benyamin nouri
+Student name :seyed Benyamin nouri
